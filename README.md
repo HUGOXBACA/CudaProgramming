@@ -14,8 +14,12 @@ Cover CUDA, PyTorch, and Triton
 Emphasis on technical details of writing faster kernels
 Culminates in a simple MLP MNIST project in CUDA
 
-Developed by renting CUDA GPU from VastAI, RTX 3070 (8GBVRAM) {subject to change}, CUDA version 13.4. 
+## Jetson Nano Super
+Sometimes developed on cuda edge device to reduce gpu rental cost.
 
 ## VAST AI
 refrence to vast ai docs: https://docs.vast.ai/sdk/python/quickstart
-VASTAI LINK TO SIGN UP: https://cloud.vast.ai/?ref_id=933796
+VASTAI LINK TO SIGN UP: https://cloud.vast.ai/?ref_id=933796i
+Developed by renting CUDA GPU from VastAI, RTX 3070 (8GBVRAM) {subject to change}, CUDA version 13.4. 
+
+
